@@ -1,0 +1,78 @@
+<!-- Copy of aktstykker.html, but it shows the already approved aktstykker -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="scripts/cookieFunctions.js"></script>
+        <script src="scripts/aktstykker.js"></script>
+        <script src="scripts/aktstykkerGodkendt/editAktstykke.js"></script>
+    </head>
+    <body>
+        <header>
+            <img src="Images/oeslogo.png" class="headerImg">
+            <p>Oversigt over aktstykker  fremsendt til Folketingets Finansudvalg</p>
+        </header>
+        <h1>Aktstykker</h1>
+        <p><b>Aktstykker sendt til godkendelse fra Folketinget:</b></p>
+        
+        
+        
+        <div class="searchGrid">
+            <aside class="filterGridBox">
+                <div><h2 class="filterGridTitle">Filter</h2></div>
+                <div class="filterGridElement">Dato</div>
+                <div class="filterGridElement">Ministerium</div>
+                <div class="filterGridElement">Fremsendelsesdato</div>
+                <div class="filterGridElement">Afgørelsesdato</div>
+                <div class="filterGridElement">Status</div>
+                <div class="filterGridElement">Nummer</div>
+            </aside>
+            
+            <div>
+                <div class="searchbarGridBox">
+                    <input type="text" class="searchbarText" placeholder="Skriv ét eller flere søgeord">
+                    <!-- <input type="submit" class="searchbarSubmit button greenButton" value="Søg"> Sike this isn't a real form -->
+                    <button onclick="location.href='aktstykker.html'" class="searchbarSubmit button greenButton">Søg</button>
+                </div>
+
+                <div class="sortGridBox">
+                    <div class="sortGridItem1">Nr.</div>
+                    <div class="sortGridItem2">Ministerium</div>
+                    <div class="sortGridItem3">Sag</div>
+                    <div class="sortGridItem4">Dato</div>
+                    <div class="sortGridItem5">Fremsendelse</div>
+                    <div class="sortGridItem6">Afgørelse</div>
+                    <div class="sortGridItem7">Status</div>
+                </div>
+                
+                <div id="unverifiedAktstykkeContainer"></div>
+        
+            </div>
+        </div>
+        
+        <!-- Unconfirmed aktstykker -->
+        <!-- TEST ELEMENTS - These should be made dynamically with JavaScript
+        <div id="unverifiedAktstykkeContainer">
+            <div class="roundedGridBox">
+                <div>Aktstykkes  om alt muligt ranom sadsad lortt</div>
+                <button style="width: 100%;" class="button greenButton">Test</button>
+            </div>
+            <div class="roundedGridBox">
+                <div>Aktstykke om noget andet lort, idk find bare på noget for at teste layout lol</div>
+                <button style="width: 100%;" class="button greenButton">Test</button>
+            </div>
+            <div class="roundedGridBox">
+                <div>Huge ass aktstykke med et alt for langt navn der 100% fucker dit layout op. Lad os lige se hvor slemt det kan blive ahahhahaha ægte wtf</div>
+                <button style="width: 100%;" class="button greenButton">Test</button>
+            </div>
+            
+        </div>-->
+        
+        <!-- <script src="scripts/createExampleAktstykker.js"></script> -->
+        <script src="scripts/aktstykkerGodkendt/updateVerifiedAktstykker.js"></script>
+        
+        <footer>IP: 235.5343.542.4 (100% real)</footer>
+    </body>
+</html>

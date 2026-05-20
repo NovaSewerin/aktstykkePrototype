@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="scripts/cookieFunctions.js"></script>
+        <script src="scripts/aktstykker.js"></script>
+        <script src="scripts/createExampleAktstykker.js"></script>
+    </head>
+    <body style="margin-left: 20%; margin-right: 20%;">
+        <!-- Haha funny description
+        <h1>Welcome to our cool aktstykke UX test</h1>
+        <p>Your mission, should you choose to accept it, is to verify the new aktstykker that have been uploaded to our database.</p>
+        <p>Click the button bellow to start the test.</p>
+        <-->
+        
+        <h1>Aktstykke UX test</h1>
+        <p>Denne side er en high-fidelity prototype, der simulerer, hvordan brugergrænsefladen på Økonomistyrelsens aktstykkeoversigt kan se ud.</p>
+        <p>Der er to versioner af testen. Den første viser hvordan siden ser ud, når man er logget ind som administrator. Den anden viser hvordan siden ser ud, når man ikke er logget ind.</p>
+        <button onclick="createTestAktstykker(); location.href='index.html';" class="button whiteButton" style="font-size: 30px">Begynd UX test (logget ind)</button>
+        <br>
+        <br>
+        <button class="button whiteButton" style="font-size: 30px">Begynd UX test (ikke logget ind) (WIP)</button>
+        <br>
+        <br>
+        <button onclick="deleteAllCookies(); location.href='index.html';" class="button whiteButton" style="font-size: 30px">Begin UX test uden cookies (debug)</button>
+    </body>
+</html>

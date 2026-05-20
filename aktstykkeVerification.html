@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="scripts/cookieFunctions.js"></script>
+        <script src="scripts/aktstykker.js"></script>
+        <script src="scripts/aktstykkeVerification/tilbageButton.js"></script>
+        <script src="scripts/aktstykkeVerification/godkendButton.js"></script>
+    </head>
+    <body onload="updateAktstykkeVerificationForm()">
+        <header>
+            <img src="Images/oeslogo.png" class="headerImg">
+            <p>Oversigt over aktstykker  fremsendt til Folketingets Finansudvalg</p>
+        </header>
+        <h1>Aktstykkegodkendelse</h1>
+        <form>
+            <div id="formGridBox">
+                
+                <label class="formGridLabel">Nummer:</label>
+                <textarea id="formNummer" class="formGridTextarea"></textarea>
+                
+                <label class="formGridLabel">Ministerium:</label>
+                <textarea id="formMinisterium" class="formGridTextarea"></textarea>
+                
+                <label class="formGridLabel">Sag:</label>
+                <textarea id="formSag" class="formGridTextarea">etestests</textarea>
+                
+                <label class="formGridLabel">Fremsendt:</label>
+                <textarea id="formFremsendt" class="formGridTextarea"></textarea>
+                
+                <label class="formGridLabel">Afgjort:</label>
+                <textarea id="formAfgjort" class="formGridTextarea"></textarea>
+                
+                <label class="formGridLabel">Status:</label>
+                <textarea id="formStatus" class="formGridTextarea"></textarea>
+                
+                <label class="formGridLabel">URL til FT:</label>
+                <textarea id="formURLFT" class="formGridTextarea"></textarea>
+                
+                <label class="formGridLabel">URL til PDF:</label>
+                <textarea id="formURLPDF" class="formGridTextarea"></textarea>
+                
+                <label class="formGridLabel">Finansår:</label>
+                <textarea id="formFinansår" class="formGridTextarea"></textarea>
+                
+                
+            </div>
+        </form>
+        <div id="aktstykkeVerificationButtonGrid">
+            <div></div> <!-- Empty div to please the allmighty grid -->
+            <div>
+                <button onclick="godkendButton()" class="button greenButton" style="float: left; padding: 5px;">Godkend og opret</button>
+                <button onclick="tilbageButton()" class="button lightGreenButton" style="float: left; margin-left: 5px; padding: 5px;">Tilbage</button>
+            </div>
+        </div>
+        <script src="scripts/aktstykkeVerification/updateAktstykkeVerificationForm.js"></script>
+    </body>
+</html>

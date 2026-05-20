@@ -1,0 +1,375 @@
+body {
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    text-align: center;
+    align-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    text-align: center;
+}
+
+.headerImg {
+    width: 200px;
+}
+
+footer {
+    position: fixed;
+    bottom: 5%;
+    right: 10%;
+}
+
+aside {
+    width: 30%;
+    float: left;
+    padding-left: 15px;
+    
+}
+
+
+
+/* BOXES */
+
+
+.searchGrid {
+    display: grid;
+    grid-template-columns: 150px auto;
+    column-gap: 30px; /* Always set this to 20px higher than it should be */
+    
+    width: 100%;
+}
+
+.searchbarGridBox {
+    display: grid;
+    grid-template-columns: auto 100px;
+    
+    width: auto;
+    padding: 5px;
+    
+    border: 1px solid black;
+    border-color: black;
+    border-width: thin;
+    border-radius: 10px;
+}
+
+.searchbarText {
+    border: 0px hidden;
+}
+
+.searchbarSubmit {
+    
+}
+
+.filterGridBox {
+    display: grid;
+    place-items: center;
+    grid-template-rows: 14% 14% 14% 14% 14% 14% 14%;
+    /*row-gap: 5%;*/
+    
+    width: 150px;
+    height: 200px;
+    
+    padding-left: 10px;
+    padding-right: 10px;
+    
+    border: 1px solid black;
+    border-color: black;
+    border-width: thin;
+    border-radius: 10px;
+}
+
+.filterGridTitle {
+    
+}
+
+.filterGridElement {
+    text-align: left;
+    border-top: solid thin black; 
+    width: 100%;
+}
+
+.sortGridBox {
+    display: grid;
+    grid-template-columns: 10% 15% 35% 15% 15% 10%;
+    
+    align-items: center;
+    
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+    border: 1px solid black;
+    border-color: black;
+    border-width: thin;
+    border-radius: 10px;
+}
+
+.sortGridItem1 {
+    grid-row: 1 / span 2;
+    
+    height: 100%;
+    align-content: center;
+    
+    border-right: 1px solid black;
+}
+
+.sortGridItem2 {
+    grid-row: 1 / span 2;
+    
+    height: 100%;
+    align-content: center;
+    
+    border-right: 1px solid black;
+}
+
+.sortGridItem3 {
+    grid-row: 1 / span 2;
+    
+    height: 100%;
+    align-content: center;
+    
+    border-right: 1px solid black;
+}
+
+.sortGridItem4 {
+    grid-column: 4 / span 2;
+    grid-row: 1 / span 1;
+    
+    height: 100%;
+    align-content: center;
+    
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+.sortGridItem5 {
+    grid-row: 2 / span 1;
+    
+    height: 100%;
+    align-content: center;
+    
+    border-right: 1px solid black;
+}
+
+.sortGridItem6 {
+    grid-row: 2 / span 1;
+    
+    height: 100%;
+    align-content: center;
+    
+    border-right: 1px solid black;
+}
+
+.sortGridItem7 {
+    grid-row: 1 / span 2;
+    
+    height: 100%;
+    align-content: center;
+}
+
+
+/* OLD
+ * .aktstykkeGridBox {
+    display: grid;
+    place-items: center;
+    grid-template-columns: 65% 30%;
+    column-gap: 5%;
+    
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+    height: 50px;
+    
+    border: 1px solid black;
+    border-color: black;
+    border-width: thin;
+    border-radius: 10px;
+}*/
+
+.aktstykkeGridBox {
+    display: grid;
+    place-items: center;
+    grid-template-columns: 10% 15% 35% 15% 15% 10%;
+    
+    
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+    height: 100px;
+    
+    border: 1px solid black;
+    border-color: black;
+    border-width: thin;
+    border-radius: 10px;
+}
+
+.aktstykkeGridItem {
+    border-right: 1px solid black;
+    word-wrap: break-word;
+    height: 100%;
+    width: 100%;
+    align-content: center;
+    
+}
+
+.aktstykkeGridItemLast {
+    word-wrap: break-word;
+    height: 100%;
+    width: 100%;
+    align-content: center;
+    
+}
+
+#aktstykkeVerificationButtonGrid {
+    display: grid;
+    grid-template-columns: 100px auto;
+    column-gap: 10px;
+    row-gap: 10px;
+    
+    margin-top: 10px;
+}
+
+#formGridBox {
+    display: grid;
+    grid-template-columns: 100px auto;
+    column-gap: 10px;
+    row-gap: 10px;
+    
+    align-items: center;
+}
+
+.formGridLabel {
+    text-align: right;
+    
+    
+}
+
+.formGridTextarea {
+    border: 1px solid black;
+    border-color: black;
+    border-width: thin;
+    border-radius: 10px;
+    
+    resize: none;
+    
+    
+    
+    display: table;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    
+    padding: 8px;
+    font-size: medium;
+    
+}
+
+
+/* BUTTONS*/
+
+/* Apply this to all buttons */
+.button {
+    border-color: black;
+    border-width: thin;
+    border-radius: 10px;
+}
+
+/* White button */
+.whiteButton {
+    background-color: white;
+}
+.whiteButton:hover {
+    background-color: lightgray;
+}
+
+/* Green button */
+.greenButton {
+    background-color: #066B43; /* Økonomistyrelsen-grøn */
+    color: white;
+}
+.greenButton:hover {
+    background-color: darkseagreen;
+}
+
+/* Light green button */
+.lightGreenButton {
+    background-color: greenyellow;
+}
+.lightGreenButton:hover {
+    background-color: darkseagreen;
+}
+
+/* Red button */
+.redButton {
+    background-color: red;
+}
+.redButton:hover {
+    
+}
+
+#gennemseAktstykker {
+    width: 175px;
+    margin-top: 10px;
+    padding: 5px;
+}
+
+#redigerTidligereAktstykker {
+    width: 175px;
+    margin-top: 10px;
+    padding: 5px;
+}
+
+#gennemseAktstykkerNumber {
+    color: red;
+}
+
+
+
+
+
+.godkendPopup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    margin-left: -200px;
+    margin-top: -125px;
+    width: 400px;
+    height: 250px;
+    
+    background: white;
+    
+    align-content: center;
+    
+    border: 5px solid black;
+    border-color: black;
+    border-radius: 50px;
+}
+
+.godkendPopupAktstykkeName {
+    
+    
+    color: white;
+    background-color: #066B43;
+    
+    /*
+    color: black;
+    background-color: white;
+    */
+    
+    margin-left: 30px;
+    margin-right: 30px;
+    padding: 10px;
+    
+    border: 1px solid black;
+    border-color: black;
+    border-width: thin;
+    border-radius: 2px;
+}

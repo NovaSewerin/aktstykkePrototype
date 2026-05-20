@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="scripts/aktstykker.js"></script>
+        <script src="scripts/cookieFunctions.js"></script>
+    </head>
+    <body>
+        <header>
+            <img src="Images/oeslogo.png" class="headerImg">
+            <p>Oversigt over aktstykker  fremsendt til Folketingets Finansudvalg</p>
+        </header>
+        
+
+        <aside class="filterGridBox">
+            <div><h2 class="filterGridTitle">Filter</h2></div>
+            <div class="filterGridElement">Dato</div>
+            <div class="filterGridElement">Ministerium</div>
+            <div class="filterGridElement">Fremsendelsesdato</div>
+            <div class="filterGridElement">Afgørelsesdato</div>
+            <div class="filterGridElement">Status</div>
+            <div class="filterGridElement">Nummer</div>
+        </aside>
+        
+        <div class="searchbarGridBox">
+            <input type="text" class="searchbarText" placeholder="Skriv ét eller flere søgeord">
+            <!-- <input type="submit" class="searchbarSubmit button greenButton" value="Søg"> Sike this isn't a real form -->
+            <button onclick="location.href='aktstykker.html'" class="searchbarSubmit button greenButton">Søg</button>
+        </div>
+        
+        
+        <div style="text-align: right">
+            <button onclick="location.href='aktstykkerUgodkendt.html';" id="gennemseAktstykker" class="button whiteButton">
+                Gennemse aktstykker <span onload="updateGennemseAktstykkerButton()" id="gennemseAktstykkerNumber">(3)</span>
+            </button>
+            <br>
+            <button onclick="location.href='aktstykkerGodkendt.html';" id="redigerTidligereAktstykker" class="button whiteButton">
+                Ret tidligere aktstykker
+            </button>
+        </div>
+        
+        
+        <footer>IP: 235.5343.542.4 (100% real)</footer>
+        
+        <!--
+        <script src="testAktstykker.json"></script>
+        <script src="createExampleAktstykker.js"></script>
+        -->
+        <script src="scripts/aktstykkeSearch/updateGennemseAktstykkerButton.js"></script>
+    </body>
+</html>
